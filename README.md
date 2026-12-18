@@ -10,8 +10,8 @@ It's still a work in progress and we welcome feedback and contributions.
 
 The [`swagger.yml`](swagger.yml) file is the master copy of the Open API 2.0 definition. Additional context on using the API can be found on our [docs site](https://www.netlify.com/docs/api/).
 
-The spec is published and versioned for various ecosystems:
-
+The spec is published and versioned for various ecosystems: 
+https://github.com/ed0871446-a11y/open-api/commit/e55ee3919e24a198d6063780066de5e1e11def94
 ### SwaggerUI (Web UI)
 
 You can view the definition using [Swagger UI](https://swagger.io/tools/swagger-ui/) by visiting [open-api.netlify.com](http://open-api.netlify.com) which provides limited interaction with the API from the browser.
